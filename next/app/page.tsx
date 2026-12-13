@@ -240,7 +240,11 @@ export default function HomePage() {
               >
                 Where
               </span>
-              <span className="mt-2 text-lg">Letada Medical Centre, Kraaifontein</span>
+              <span className="mt-2 text-lg">
+                Letada Medical Centre, Kraaifontein
+                <br />
+                Somerset West Office Park, Somerset West
+              </span>
             </div>
             <div className="flex flex-col sm:border-l sm:pl-10">
               <span
@@ -421,7 +425,8 @@ export default function HomePage() {
                 <p className="mt-5 text-lg" style={{ color: "var(--text-soft)" }}>
                   The practice offers counselling, trauma and crisis intervention, family
                   mediation and employee wellness support — in person at Letada Medical
-                  Centre in Windsor Park, Kraaifontein, or online by video call.
+                  Centre in Windsor Park, Kraaifontein, or at Somerset West Office Park in
+                  Somerset West (serving Strand &amp; surrounds), or online by video call.
                 </p>
               </div>
 
@@ -442,6 +447,11 @@ export default function HomePage() {
                     Windsor Park, Kraaifontein
                     <br />
                     Cape Town, 7530
+                    <br />
+                    <br />
+                    Somerset West Office Park
+                    <br />
+                    Somerset West (serving Strand &amp; surrounds)
                   </dd>
                 </div>
                 <div>
@@ -529,7 +539,8 @@ export default function HomePage() {
             <h2 className="mt-3 text-3xl sm:text-5xl">Ready to take the first step?</h2>
             <p className="band-soft mx-auto mt-6 max-w-xl text-lg">
               Reach out to arrange a consultation. Sessions are available in person in
-              Kraaifontein or online, wherever you are.
+              Kraaifontein or Somerset West (serving Strand &amp; surrounds), or online,
+              wherever you are.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <a

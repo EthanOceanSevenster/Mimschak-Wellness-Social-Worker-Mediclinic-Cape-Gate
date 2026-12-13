@@ -145,8 +145,8 @@ export function SiteFooter() {
             />
           </span>
           <p className="mt-6 max-w-xs text-[0.95rem]" style={{ color: "var(--text-soft)" }}>
-            A private social work practice in Kraaifontein, Cape Town. In person or online,
-            wherever you are.
+            A private social work practice in Kraaifontein and Somerset West, Cape Town. In
+            person or online, wherever you are.
           </p>
         </div>
 
@@ -230,6 +230,11 @@ export function SiteFooter() {
               <br />
               Cape Town, 7530
             </li>
+            <li style={{ color: "var(--text-soft)" }}>
+              Somerset West Office Park
+              <br />
+              Somerset West (serving Strand &amp; surrounds)
+            </li>
           </ul>
         </div>
       </div>
@@ -239,7 +244,10 @@ export function SiteFooter() {
           className="flex flex-col gap-2 text-[0.95rem] sm:flex-row sm:items-center sm:justify-between"
           style={{ color: "var(--text-soft)" }}
         >
-          <p>&copy; {new Date().getFullYear()} Mimshack Wellness. Kraaifontein, Cape Town.</p>
+          <p>
+            &copy; {new Date().getFullYear()} Mimshack Wellness. Kraaifontein &amp; Somerset
+            West, Cape Town.
+          </p>
           <p>
             Phakama Ndamase &middot; Registered social worker &middot; SACSSP 10-25003 &middot;
             Practice number 089 000 0495425
