@@ -243,7 +243,7 @@ export default function HomePage() {
               <span className="mt-2 text-lg">
                 Letada Medical Centre, Kraaifontein
                 <br />
-                Somerset West Office Park, Somerset West
+                Somerset West Office Park, Somerset West (serving Strand &amp; surrounds)
               </span>
             </div>
             <div className="flex flex-col sm:border-l sm:pl-10">
