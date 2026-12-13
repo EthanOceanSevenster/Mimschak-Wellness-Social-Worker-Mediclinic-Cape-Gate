@@ -243,7 +243,7 @@ export default function HomePage() {
               <span className="mt-2 text-lg">
                 Letada Medical Centre, Kraaifontein
                 <br />
-                Somerset West Office Park, Somerset West (serving Strand &amp; surrounds)
+                Somerset West Office Park, Somerset West, Strand
               </span>
             </div>
             <div className="flex flex-col sm:border-l sm:pl-10">
@@ -426,7 +426,7 @@ export default function HomePage() {
                   The practice offers counselling, trauma and crisis intervention, family
                   mediation and employee wellness support — in person at Letada Medical
                   Centre in Windsor Park, Kraaifontein, or at Somerset West Office Park in
-                  Somerset West (serving Strand &amp; surrounds), or online by video call.
+                  Somerset West, Strand, or online by video call.
                 </p>
               </div>
 
@@ -451,7 +451,7 @@ export default function HomePage() {
                     <br />
                     Somerset West Office Park
                     <br />
-                    Somerset West (serving Strand &amp; surrounds)
+                    Somerset West, Strand
                   </dd>
                 </div>
                 <div>
@@ -539,7 +539,7 @@ export default function HomePage() {
             <h2 className="mt-3 text-3xl sm:text-5xl">Ready to take the first step?</h2>
             <p className="band-soft mx-auto mt-6 max-w-xl text-lg">
               Reach out to arrange a consultation. Sessions are available in person in
-              Kraaifontein or Somerset West (serving Strand &amp; surrounds), or online,
+              Kraaifontein or Somerset West, Strand, or online,
               wherever you are.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">

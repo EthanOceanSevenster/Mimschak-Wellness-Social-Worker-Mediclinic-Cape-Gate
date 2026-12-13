@@ -233,7 +233,7 @@ export function SiteFooter() {
             <li style={{ color: "var(--text-soft)" }}>
               Somerset West Office Park
               <br />
-              Somerset West (serving Strand &amp; surrounds)
+              Somerset West, Strand
             </li>
           </ul>
         </div>
